@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RencanaKeluarga — Perencana Anggaran Keluarga</title>
+<meta name="description" content="RencanaKeluarga: perencana anggaran keluarga Indonesia. Atur pemasukan, pos wajib, dana darurat, tujuan tabungan, dan tips hemat — semua dihitung langsung di peramban Anda.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">RK</span>
+      <span class="brand-text">
+        <strong>RencanaKeluarga</strong>
+        <small>Perencana anggaran keluarga Indonesia</small>
+      </span>
+    </a>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/" data-nav="/">Beranda</a>
+      <a href="#/rencana" data-nav="/rencana">Perencana</a>
+      <a href="#/tujuan" data-nav="/tujuan">Tujuan</a>
+      <a href="#/grafik" data-nav="/grafik">Visualisasi</a>
+      <a href="#/tips" data-nav="/tips">Tips Hemat</a>
+    </nav>
+  </div>
+</header>
+<main id="app" class="wrap" aria-live="polite"></main>
+<footer class="footer">
+  <div class="wrap">
+    <p><strong>RencanaKeluarga</strong> — situs statis yang bekerja sepenuhnya di peramban Anda: ubah angka di halaman Perencana, dan semua grafik, target dana darurat, serta tanggal tercapai tujuan ikut berubah. Tanpa akun, tanpa server, tanpa iklan.</p>
+    <p>Data contoh keluarga tersimpan di peramban Anda (localStorage) dan bisa diubah atau dihapus kapan saja lewat tombol “Muat ulang contoh” di bawah. Angka dalam Rupiah.</p>
+    <p><button type="button" class="btn btn-ghost" data-action="reset-seed">Muat ulang data contoh</button></p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
