@@ -91,11 +91,13 @@ export function garisTren(titik, lebar = 640, tinggi = 260) {
   svg += '<path d="' + garis + ' L' + x(titik.length - 1).toFixed(1) + ' ' + (atas + areaTinggi).toFixed(1) +
     ' L' + x(0).toFixed(1) + ' ' + (atas + areaTinggi).toFixed(1) + ' Z" fill="#0e6b4f" fill-opacity="0.08"/>';
   titik.forEach((t, i) => {
+    const jangkar = i === 0 ? 'start' : (i === titik.length - 1 ? 'end' : 'middle');
+    const xLabel = i === 0 ? kiri : (i === titik.length - 1 ? lebar - 8 : x(i));
     svg += '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(t.jumlah).toFixed(1) + '" r="5" fill="#c9a227" stroke="#0a4f3a" stroke-width="2">' +
       '<title>' + esc(t.bulan) + ': ' + esc(rupiahSingkat(t.jumlah)) + '</title></circle>';
-    svg += '<text x="' + x(i).toFixed(1) + '" y="' + (y(t.jumlah) - 11).toFixed(1) + '" text-anchor="middle" font-size="11" font-weight="700" fill="#0a4f3a">' +
+    svg += '<text x="' + xLabel.toFixed(1) + '" y="' + (y(t.jumlah) - 11).toFixed(1) + '" text-anchor="' + jangkar + '" font-size="11" font-weight="700" fill="#0a4f3a">' +
       esc(rupiahSingkat(t.jumlah)) + '</text>';
-    svg += '<text x="' + x(i).toFixed(1) + '" y="' + (tinggi - 8) + '" text-anchor="middle" font-size="12" fill="#22312a">' + esc(t.bulan) + '</text>';
+    svg += '<text x="' + xLabel.toFixed(1) + '" y="' + (tinggi - 8) + '" text-anchor="' + jangkar + '" font-size="12" fill="#22312a">' + esc(t.bulan) + '</text>';
   });
   svg += '</svg>';
   return svg;
