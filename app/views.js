@@ -148,7 +148,7 @@ export function viewTujuan(state) {
       '" aria-valuemin="0" aria-valuemax="100"><span style="width:' + persenT + '%"></span></div>' +
       '<p><strong>' + rupiah(t.terkumpul) + '</strong> dari target <strong>' + rupiah(t.target) + '</strong><br>' +
       '<span class="muted">Kurang ' + rupiah(Math.max(0, t.target - t.terkumpul)) + '</span></p>' +
-      '<p>' + (bulan === 0 ? '🎉 Tujuan ini sudah tercapai!' :
+      '<p>' + (bulan === 0 ? 'Tujuan ini sudah tercapai!' :
         'Tercapai sekitar <strong>' + bulanTahun(iso) + '</strong> (' + durasiBulan(bulan) +
         ' lagi) bila menabung ' + rupiah(t.perBulan) + ' / bulan.') + '</p>' +
       '<div class="field-row"><div><label for="tujuan-terkumpul-' + i + '">Terkumpul (Rp)</label>' +

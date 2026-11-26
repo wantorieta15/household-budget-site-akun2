@@ -75,6 +75,7 @@ export const SEED = {
     { id: 'perbaiki', judul: 'Perbaiki barang sebelum beli baru', rincian: 'Kipas angin, sandal, atau tas sekolah sering masih bisa diperbaiki murah.', kategori: 'Rumah', hemat: 130000 },
   ],
   tipsDipilih: ['bekal', 'pasar', 'masak'],
+  tujuanDampak: 0, // indeks tujuan yang dipercepat kalkulator dampak di halaman Tips
   hariIni: '2026-11-26',
 };
 
